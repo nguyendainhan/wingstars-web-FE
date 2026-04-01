@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF6B93; /* Màu hồng chủ đạo */
+  --color-sidebar: #FDFBFC; /* Màu nền sidebar */
+}
